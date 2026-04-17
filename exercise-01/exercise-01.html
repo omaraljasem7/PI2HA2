@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Übung 1: Kommandozeile und git</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@exampledev/new.css@latest/new.min.css">
+</head>
+
+<body>
+    <header>
+        <h1>Übung 1: Kommandozeile und git</h1>
+        <p>
+            in <a href="https://moodle.thm.de/course/view.php?id=11780">INF1006 Praktische Informatik 2</a>
+            von <a href="https://www.thm.de/mni/martin-weigel">Prof. Dr. Martin Weigel</a>
+        </p>
+    </header>
+
+    <main>
+        <p>
+            Willkommen zur ersten Übung! Denken Sie daran, dass dieses Übungsblatt dafür da ist, dass Sie die Inhalte
+            der Vorlesung vertiefen und erlernen. Wir helfen Ihnen gerne bei Fragen!
+        </p>
+
+        <section>
+            <h2>Aufgabe 1: Tooling</h2>
+            <p>
+                Für PI2 sind folgende Programme notwendig, bitte installieren Sie diese möglichst früh, damit wir Ihnen
+                bei Problemen in der Übung helfen können:
+            </p>
+
+            <ul>
+                <li>Just (<a
+                        href="https://github.com/MartinWeigel/Toolchain?tab=readme-ov-file#just">Installationsanleitung</a>)
+                </li>
+                <li>Podman (<a
+                        href="https://github.com/MartinWeigel/Toolchain?tab=readme-ov-file#podman">Installationsanleitung</a>)
+                </li>
+                <li>Editor/IDE: Empfohlen wird VSCodium oder VSCode (<a
+                        href="https://github.com/MartinWeigel/Toolchain?tab=readme-ov-file#vscodium-optional">Installationsanleitung</a>)
+                </li>
+                <li>Git (<a href="https://git-scm.com/install/windows">Installationsanleitung</a>)</li>
+            </ul>
+
+            <p>Starten Sie nach der Installation von git ein neues Terminal und klonen Sie das Übungs-Repository:</p>
+            <p><code>git clone https://git.thm.de/praktische-informatik-2/exercises.git</code></p>
+            <p>
+                Öffnen Sie im Anschluss die Datei <em>exercise-01/exercise-01.html</em> von Ihrer Festplatte im Browser.
+            </p>
+        </section>
+
+        <section>
+            <h2>Aufgabe 2: Pokémon Shell-Adventure</h2>
+            <p>
+                Als nächstes lernen wir mit Dateien und Verzeichnissen innerhalb einer UNIX-Shell umzugehen. Starten Sie
+                dazu folgenden Container, der bereits mehrere Dateien und Verzeichnisse beinhaltet:
+            </p>
+
+            <p><code>
+                podman run --rm -ti --hostname Piepi git-registry.thm.de/praktische-informatik-2/registry/exercise-01:latest
+            </code></p>
+
+            <h3>Reisevorbereitung</h3>
+            <p>Jede Reise braucht eine gute Planung. Bevor es losgeht...</p>
+            <ol>
+                <li>Finden Sie heraus in welchem Verzeichnis Sie sich nach dem Start befinden.</li>
+                <li>Wie lautet der Benutzername?</li>
+                <li>Welchen Namen hat der Computer?</li>
+            </ol>
+
+            <h3>Die Reise beginnt...</h3>
+            <p>Wir ziehen durch die Kanto-Region, um unseren Pokédex zu füllen...</p>
+            <ol>
+                <li>Welche Unterverzeichnisse befinden sich im aktuellen Ordner?</li>
+                <li>Wechseln Sie in das Verzeichnis <em>Route-2</em>.</li>
+                <li>Welche Dateien befinden sich in dem Verzeichnis?</li>
+                <li>Lassen Sie sich den Dateiinhalt der Datei
+                    <a href="https://www.pokemon.com/de/pokedex/raupy">Raupy</a>.md ausgeben.
+                </li>
+                <li>
+                    Gehen Sie zurück in den Startordner. Explorieren Sie alle Verzeichnisse und Unterverzeichnisse.
+                    Suchen Sie die Datei mit dem Namen <a href="https://www.pokemon.com/de/pokedex/mew">Mew</a>.md und
+                    lassen Sie sich den Inhalt ausgeben.
+                </li>
+            </ol>
+
+            <p>
+                <strong>Tipp:</strong> Einen schnellen Überblick über alle Unterverzeichnisse und deren Dateien erhalten
+                Sie mit: <code>tree</code>. Verwenden Sie ansonsten die Befehle aus der Vorlesung.
+            </p>
+
+            <h3>Team-Building und Level-Up</h3>
+            <p>Bevor es zum finalen Kamp kommen kann, müssen wir ein starkes Team aufbauen...</p>
+            <img src="images/004.png" width="100px" alt="Glumanda">
+            <img src="images/012.png" width="100px" alt="Smettbo">
+            <img src="images/151.png" width="100px" alt="Mew">
+            <img src="images/150.png" width="100px" alt="Mewtu">
+            <img src="images/137.png" width="100px" alt="Porygon">
+            <ol>
+                <li>Erstellen Sie einen neuen Ordner <em>Team</em> im Startordner (<em>Kanto</em>)</li>
+                <li>Prof. Weigel schenkt Ihnen einen Starter (in-game). Wählen Sie:
+                    <a href="https://www.pokemon.com/de/pokedex/bisasam">Bisasam</a>,
+                    <a href="https://www.pokemon.com/de/pokedex/glumanda">Glumanda</a> oder
+                    <a href="https://www.pokemon.com/de/pokedex/schiggy">Schiggy</a>, indem Sie eine
+                    passende Markdown-Datei anlegen.
+                </li>
+                <li>
+                    Geben Sie ihrem Starter einen Spitznamen, indem Sie den Namen als Inhalt in die Datei schreiben.
+                </li>
+                <li>
+                    Verschieben Sie <a href="https://www.pokemon.com/de/pokedex/raupy">Raupy</a>.md und
+                    <a href="https://www.pokemon.com/de/pokedex/mew">Mew</a>.md in den
+                    Team-Ordner.
+                </li>
+                <li>
+                    Erstellen Sie eine Kopie von <a href="https://www.pokemon.com/de/pokedex/mew">Mew</a>.md mit dem
+                    Namen <a href="https://www.pokemon.com/de/pokedex/mewtu">Mewtu</a>.md.
+                </li>
+                <li>
+                    Laden Sie sich mit <code>curl</code> die Datei
+                    <code>https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/137.png</code>
+                    herunter und
+                    nennen Sie diese in <a href="https://www.pokemon.com/de/pokedex/porygon">Porygon</a>.png um.
+                </li>
+                <li>Entwickeln Sie <a href="https://www.pokemon.com/de/pokedex/raupy">Raupy</a>.md erst zu
+                    <a href="https://www.pokemon.com/de/pokedex/safcon">Safcon</a>.md und dann zu
+                    <a href="https://www.pokemon.com/de/pokedex/smettbo">Smettbo</a>.md weiter, indem Sie die Datei
+                    entsprechend umbenennen.
+                </li>
+            </ol>
+
+            <h3>Top-4</h3>
+            <p>Sie sind jetzt bereit es mit den vier besten Trainern der Kommandozeilenwelt aufzunehmen...</p>
+            <img src="images/Lorelei.png">
+            <img src="images/Bruno.png">
+            <img src="images/Agathe.png">
+            <img src="images/Siegfried.png">
+            <ol>
+                <li>Betreten Sie den Ordner <em>Indigo-Plateau</em>.</li>
+                <li>Schauen Sie sich mit <code>ls *.png</code> die mächtigen Top-4 Trainerdateien an.</li>
+                <li>Erstellen Sie einen Ordner <em>Trash</em>.</li>
+                <li>
+                    Verschieben Sie <em>Lorelei.png</em>, <em>Bruno.png</em> und <em>Agathe.png</em> in den
+                    Trash-Ordner.
+                </li>
+                <li>Der letzte Kampf beginnt: Löschen Sie <em>Siegfried.png</em> vom Dateisystem.</li>
+                <li>
+                    Doch nicht. Überraschung! Ein weiterer Kampf! Der Rivale taucht auf und fordert Sie auf zum
+                    ultimativen Match. Zeit für ein Duell! Wenn Sie sich den Inhalt von <em>Rivale.txt</em> ausgeben
+                    lassen, verhöhnt dieser Sie und ist auf dem Weg das Duell zu gewinnen. Es gibt nur einen Weg: Sie
+                    müssen ihn in das <a href="https://yugioh.fandom.com/de/wiki/Reich_der_Schatten">Reich der
+                        Schatten</a> verbannen. An diesem Ort verschwindet alles, was dort hin geschrieben wird. Geben
+                    Sie erneut den Inhalt von <em>Rivale.txt</em> aus und leiten Sie die Ausgabe mit <code>&gt;</code>
+                    nach <code>/dev/null</code> um.
+                </li>
+                <li><abbr title="Good Game!">GG!</abbr> Sie haben gewonnen! Game Over.</li>
+            </ol>
+
+            <h3>[NEW GAME+] Ein wahrer Champion</h3>
+            <p>
+                ...der Kommandozeile muss auch den <code>tar</code>-Befehl nutzen können. Dieser Befehl ist nicht
+                einfach und führt regelmäßig Menschen in die Verzweiflung
+                (siehe <a href="https://xkcd.com/1168/">xkcd Comic</a>). Versuchen Sie sich die notwendigen Optionen
+                mittels <code>--help</code> beizubringen.
+            </p>
+            <ol>
+                <li>
+                    Gönnen Sie Ihrem Team eine Pause, indem Sie alle Pokémon im Ordner <em>Team</em> in eine Datei
+                    <em>pokeball.tar.gz</em> packen und komprimieren.
+                </li>
+                <li>
+                    Prüfen Sie, ob es dem Team im Pokéball gut geht, indem Sie sich den Inhalt des Archivs anzeigen
+                    lassen (ohne es zu entpacken).
+                </li>
+                <li>
+                    Entpacken Sie das Archiv im Anschluss in einen Ordner <em>Strandurlaub</em>, um mit Ihren Pokémon
+                    eine Füllerepisode am Strand zu verbringen, bevor es mit der Aufgaben-Serie weitergeht.
+                </li>
+            </ol>
+        </section>
+
+
+        <section>
+            <h2>Aufgabe 3: Cheating the Shell</h2>
+            <p>
+                Das war anstrengend und langwierig! Wir können uns das Spiel aber etwas einfacher machen, indem wir
+                mehrere Befehle als Stapelverarbeitung nacheinander ausführen lassen. Öffnen Sie
+                <em>PI2-Exercises.code-workspace</em>. Im Explorer finden unter <em>exercise-01/cheatcodes</em> eine
+                Datei <em>winner-winner-chicken-dinner.sh</em>. Öffnen Sie diese und erfüllen Sie die TODOs in der
+                Datei. Öffnen Sie danach ein integriertes Terminal im VS Code Workspace und starten Sie einen Container
+                mit:
+            </p>
+
+            <p><code>podman run --rm -ti -v ./exercise-01/cheatcodes:/cheatcodes:Z git-registry.thm.de/praktische-informatik-2/registry/exercise-01:latest</code>
+            </p>
+
+            <p>
+                Der Befehl bindet die Cheatcodes in den startenden Container ein. Da unsere Container beim Starten immer
+                neu aus einem Image erstellt werden, befinden Sie sich erneut am Anfang des Spiels. Führen Sie den Cheat
+                mit <code>sh /cheatcodes/winner-winner-chicken-dinner.sh</code> im Container aus. Hat alles geklappt?
+                Prüfen Sie den <em>Team</em> und <em>Indigo-Plateau</em> Ordner.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>Aufgabe 4: THM GitLab</h2>
+            <p>
+                Die THM betreibt einen eigenen <a href="https://git.thm.de/">GitLab-Server</a>. Auf diesem können Sie
+                eigene git-Repositories erstellen und verwalten. Zum Beispiel zur Aufbewahrung Ihrer Hausübungen zu
+                Backup- und Kollaborationszwecken.
+            </p>
+            <ol>
+                <li>Besuchen Sie den <a href="https://git.thm.de/">GitLab-Server</a> im Browser und loggen Sie sich mit
+                    Ihrem THM-Account ein.</li>
+                <li>Erstellen Sie ein neues <em>privates</em> Projekt (z.B. <em>PI2-Exercise-01</em>)</li>
+                <li>Klonen Sie das Repository durch <code>git clone https://git.thm.de/...</code> im Terminal. Achten
+                    Sie darauf die richtige URL für das Repository zu verwenden. Sollten Sie nach einem Nutzernamen und
+                    Passwort gefragt werden, geben Sie erneut Ihren THM-Login ein. Sollten Sie nicht nach einem
+                    Nutzernamen gefragt werden, schreiben Sie Ihn wie folgt in die URL:
+                    <code>git clone https://USERNAME@git.thm.de/...</code>
+                </li>
+                <li>Kopieren Sie die Cheatdatei aus der letzten Aufgabe in das Repository. Fügen Sie die Datei mit
+                    <code>git add</code> hinzu und committen Sie die Datei.
+                </li>
+                <li>Pushen Sie den Stand Ihrer Versionsdatenbank auf den Server: <code>git push</code>.</li>
+                <li>Prüfen Sie im Browser, ob die Datei im GitLab-Repository angekommen ist.</li>
+                <li>Geben Sie Ihrem Übungsgruppen-Team Zugriff auf das Repository (Seitenleiste: <em>Manage > Members >
+                        Invite</em> (Rolle: Developer). Sollten Sie kein HÜ-Team haben, bilden Sie ein Team mit Ihren
+                    Sitznachbarn.</li>
+                <li>Klonen Sie das Repository Ihres Teamspartners. Ändern Sie die Datei und fügen Sie eine weitere Datei
+                    hinzu. Pushen Sie die Änderung und lassen Sie Ihren Teampartner die Änderungen pullen.</li>
+            </ol>
+            <p>Das war es mit den Übungen! Spielen Sie gerne noch etwas mit dem Repository herum, um mehr Erfahrung mit
+                Git zu sammeln. Versuchen Sie z.B. einmal, zeitgleich die gleiche Datei zu bearbeiten, um einen
+                Merge-Konflikt zu provozieren. Übung macht den Meister!</p>
+        </section>
+    </main>
+</body>
+
+</html>
