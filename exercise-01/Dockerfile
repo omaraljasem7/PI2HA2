@@ -1,4 +1,4 @@
-# Build with: podman build -t git-registry.thm.de/praktische-informatik-2/exercises/pi2-exercise-01:latest .
+# Build with: podman build -t git-registry.thm.de/praktische-informatik-2/registry/exercise-01:latest .
 FROM docker.io/library/alpine:3.23.4
 
 # Install curl
