@@ -19,7 +19,7 @@ Starten Sie nach der Installation von git ein neues Terminal und klonen Sie das 
 git clone https://git.thm.de/praktische-informatik-2/exercises-sose-2026.git
 ```
 
-Öffnen Sie im Anschluss die Datei *exercise-01/exercise-01.html* von Ihrer Festplatte im Browser.
+Öffnen Sie im Anschluss die Datei *exercise-01/README.md* von Ihrer Festplatte im Editor.
 
 
 
