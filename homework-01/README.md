@@ -129,10 +129,10 @@ Helfen Sie Professor Eich dabei, die Rechenkapazität des PCs zu verwalten. Es s
 | Prozesse      | Verfügbar nach    | Rechenzeit    |
 |---------------|-------------------|---------------|
 | A             | 0 ms              |  7 ms         |
-| A             | 0 ms              |  5 ms         |
-| A             | 3 ms              |  3 ms         |
-| A             | 0 ms              | 13 ms         |
-| A             | 0 ms              |  9 ms         |
+| B             | 0 ms              |  5 ms         |
+| C             | 3 ms              |  3 ms         |
+| D             | 0 ms              | 13 ms         |
+| E             | 0 ms              |  9 ms         |
 
 Geben Sie für **beiden** Scheduling-Verfahren folgende Informationen an:
 1. In welcher *Reihenfolge* das Scheduling-Verfahren die Prozesse bearbeitet sowie die jeweilige Ausführungsdauer jedes Durchlaufs (bei präemptiven Verfahren können Prozesse mehrfach vorkommen). Beachten Sie dabei, dass nicht alle Prozesse sofort verfügbar sind.
