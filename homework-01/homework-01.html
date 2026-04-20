@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Hausübung 1: Kommandozeile und Betriebssysteme</title>
+    <link rel="stylesheet" href="./new.css">
+</head>
+
+<body>
+    <header>
+        <h1>Übung 1: Kommandozeile und Betriebssysteme</h1>
+        <p>
+            in <a href="https://moodle.thm.de/course/view.php?id=11780">INF1006 Praktische Informatik 2</a>
+            von <a href="https://www.thm.de/mni/martin-weigel">Prof. Dr. Martin Weigel</a>
+        </p>
+    </header>
+
+    <main>
+        <p>
+            Die erste Hausübung prüft Ihr Verständnis von Kommandozeile und Betriebssystemen. Bearbeiten Sie
+            die Aufgaben und laden Sie Ihre Lösung in Moodle hoch. Für die Abgabe müssen Sie in einer Hausübungsgruppe
+            eingetragen sein. Schreiben Sie Ihre Lösungen in eine Markdown-Datei und laden Sie diese hoch.
+            Um zusätzlich Erfahrung mit Git zu sammeln, empfiehlt es sich, die Lösung in einem Git-Repository zu
+            verwalten.
+        </p>
+        <p>
+            <strong>Achtung:</strong> Wie in der Vorlesung angekündigt, reicht es nicht aus, die richtige Lösung
+            abzugeben (siehe Pākiki). Sie müssen den Lösungsweg verstehen und auch andere Aufgaben des gleichen Typs
+            lösen können. Dazu erhalten Sie in der Übung nach der Abgabe eine neue Aufgabe, die Sie ohne Nachschlagen
+            zügig lösen können sollen. Bereiten Sie sich also gut vor!
+        </p>
+
+
+        <section>
+            <h2>Aufgabe 1: Dateisysteme &ndash; FAT</h2>
+            <p>
+                Helfen Sie dem Pokémon-Forschungsteam, die Daten eines <a href="FAT-Tabelle.html">antiken
+                    FAT-Speichers</a> zu rekonstruieren. Der Speicher verwendet 4 Bytes pro Cluster statt der heute
+                üblichen 4 kB. Eine Kopie des Speichers finden Sie in den Dateien FAT-Tabelle.ods und FAT-Tabelle.csv.
+            </p>
+            <ol>
+                <li>
+                    Rekonstruieren Sie alle drei Dateien aus dem Stammverzeichnis. Geben Sie die Clusterkette und den
+                    Text in Ihrer Lösung an.
+                </li>
+                <li>
+                    Speichern Sie anschließend folgende Nachricht im FAT-Speicher:
+                    <code>Relaxo ist mein Spirit-Pokémon</code>. Überschreiben Sie dabei nur freie Cluster. Das erste
+                    Cluster soll an Position 3 stehen. Nutzen Sie jeweils das nächstfolgende freie Cluster für Ihre
+                    Clusterkette und ergänzen Sie das Stammverzeichnis entsprechend (<code>Relaxo.txt</code>).
+                </li>
+            </ol>
+        </section>
+
+
+
+        <section>
+            <h2>Aufgabe 2: Dateisysteme &ndash; ext2</h2>
+            <p>Gegeben sei ein <strong>ext2-Dateisystem</strong> mit folgenden Eigenschaften:</p>
+            <ul>
+                <li>Clustergröße: 4 Bytes</li>
+                <li>12 direkte Clusteradressen pro Inode</li>
+                <li>Clusteradressen sind 4 Byte lang</li>
+            </ul>
+
+            <table>
+                <caption>
+                    Inode-Tabelle
+                </caption>
+                <thead>
+                    <tr>
+                        <th>Inode</th>
+                        <th>Typ</th>
+                        <th>Größe</th>
+                        <th>Direkte Clusteradressen</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Verzeichnis</td>
+                        <td>64 Bytes</td>
+                        <td>105, 203, 87, 156, ...</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Datei</td>
+                        <td>13 Bytes</td>
+                        <td>42, 199, 73, 8</td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>Datei</td>
+                        <td>16 Bytes</td>
+                        <td>301, 15, 222, 89</td>
+                    </tr>
+                    <tr>
+                        <td>29</td>
+                        <td>Datei</td>
+                        <td>30 Bytes</td>
+                        <td>50, 178, 12, 234, 99, 9, 188, 241</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <table>
+                <caption>
+                    Inode 1: Cluster-Inhalte des Wurzelverzeichnisses
+                </caption>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Inode</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>starter.txt</td>
+                        <td>8</td>
+                    </tr>
+                    <tr>
+                        <td>legend.txt</td>
+                        <td>17</td>
+                    </tr>
+                    <tr>
+                        <td>team.txt</td>
+                        <td>29</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <table>
+                <caption>
+                    Datencluster
+                </caption>
+                <thead>
+                    <tr>
+                        <th>Cluster</th>
+                        <th>Inhalt</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>8</td>
+                        <td>i^-^</td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>ames</td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>ket_</td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>ou_i</td>
+                    </tr>
+                    <tr>
+                        <td>42</td>
+                        <td>Pika</td>
+                    </tr>
+                    <tr>
+                        <td>50</td>
+                        <td>Team</td>
+                    </tr>
+                    <tr>
+                        <td>73</td>
+                        <td>Evol</td>
+                    </tr>
+                    <tr>
+                        <td>89</td>
+                        <td>tark</td>
+                    </tr>
+                    <tr>
+                        <td>99</td>
+                        <td>ie+J</td>
+                    </tr>
+                    <tr>
+                        <td>118</td>
+                        <td>igel</td>
+                    </tr>
+                    <tr>
+                        <td>167</td>
+                        <td>Glur</td>
+                    </tr>
+                    <tr>
+                        <td>178</td>
+                        <td>_Roc</td>
+                    </tr>
+                    <tr>
+                        <td>188</td>
+                        <td>Mauz</td>
+                    </tr>
+                    <tr>
+                        <td>199</td>
+                        <td>chu+</td>
+                    </tr>
+                    <tr>
+                        <td>222</td>
+                        <td>st_s</td>
+                    </tr>
+                    <tr>
+                        <td>234</td>
+                        <td>Jess</td>
+                    </tr>
+                    <tr>
+                        <td>241</td>
+                        <td>i!?@</td>
+                    </tr>
+                    <tr>
+                        <td>245</td>
+                        <td>lum_</td>
+                    </tr>
+                    <tr>
+                        <td>301</td>
+                        <td>Raik</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <ol>
+                <li>
+                    Wie lauten die Inhalte der drei Dateien im Wurzelverzeichnis?
+                </li>
+                <li>
+                    Ein neuer Eintrag <em>shiny.txt</em> mit Inode 35 soll zum Wurzelverzeichnis hinzugefügt werden. Die
+                    Datei soll den Inhalt <code>Shiny-Suche läuft!</code> enthalten. Gehen Sie davon aus, dass alle
+                    nicht angegebenen Clusteradresse unbelegt sind und starten Sie bei Clusteradresse 140. Passen Sie
+                    dazu alle notwendigen Tabellen an.
+                </li>
+            </ol>
+        </section>
+
+
+
+        <section>
+            <h2>Aufgabe 3: Prozessverwaltung &ndash; Scheduling</h2>
+            <p>In dieser Aufgabe vertiefen wir das Wissen zu zwei Scheduling-Algorithmen:</p>
+            <ol>
+                <li>
+                    <strong>Round-Robin Scheduling</strong> (präemptiv) mit Zeitscheiben von 5 ms. Initialisierung:
+                    Alle
+                    bei t=0 verfügbaren Prozesse werden alphabetisch sortiert (A, B, D, E). Einreihungsregel:
+                    Unterbrochene Prozesse werden immer am Ende der aktuellen Ready-Queue eingereiht.
+                </li>
+                <li>
+                    <strong>Shortest Job First (SJF) Scheduling</strong> (nicht-präemptiv), bei dem jeweils der
+                    Prozess
+                    mit der kürzesten Restrechenzeit aus der Ready-Queue gewählt wird. Bei gleicher Rechenzeit
+                    entscheidet die alphabetische Reihenfolge.
+                    (<a href="https://de.wikipedia.org/wiki/Shortest-Job-Next#Beispiel">siehe Wikipedia</a>).
+                </li>
+            </ol>
+
+            <p>
+                Helfen Sie Professor Eich dabei, die Rechenkapazität des PCs zu verwalten. Es sollen die folgenden
+                fünf
+                Prozesse gerechnet werden:
+            </p>
+            <table>
+                <caption>
+                    Scheduling Tabelle
+                </caption>
+                <thead>
+                    <tr>
+                        <th>Prozesse</th>
+                        <th>Verfügbar nach [ms]</th>
+                        <th>Rechenzeit [ms]</th>
+                </thead>
+                <tr>
+                    <td>A</td>
+                    <td>0 ms</td>
+                    <td>7 ms</td>
+                </tr>
+                <tr>
+                    <td>B</td>
+                    <td>0 ms</td>
+                    <td>5 ms</td>
+                </tr>
+                <tr>
+                    <td>C</td>
+                    <td>3 ms</td>
+                    <td>3 ms</td>
+                </tr>
+                <tr>
+                    <td>D</td>
+                    <td>0 ms</td>
+                    <td>13 ms</td>
+                </tr>
+                <tr>
+                    <td>E</td>
+                    <td>0 ms</td>
+                    <td>9 ms</td>
+                </tr>
+            </table>
+
+            Geben Sie für <strong>beiden</strong> Scheduling-Verfahren folgende Informationen an:
+            <ol>
+                <li>
+                    In welcher <em>Reihenfolge</em> das Scheduling-Verfahren die Prozesse bearbeitet sowie die
+                    jeweilige Ausführungsdauer jedes Durchlaufs (bei präemptiven Verfahren können Prozesse mehrfach
+                    vorkommen). Beachten Sie dabei, dass nicht alle Prozesse sofort verfügbar sind.
+                </li>
+                <li>
+                    Für jeden Prozess die <em>Laufzeit</em> (Turnaround Time). Dies ist die Zeitspanne von der
+                    Ankunft
+                    eines Prozesses bis zu seiner vollständigen Ausführung (Fertigstellung).
+                </li>
+                <li>
+                    Für jeden Prozess die <em>Wartezeit</em> (Waiting Time). Die Wartezeit eines Prozesses ist die
+                    Gesamtzeit, die er in der Ready-Queue verbringt (Turnaround Time minus tatsächliche Rechenzeit).
+                </li>
+                <li>
+                    Die Anzahl der <em>Kontextwechsel</em> (Context Switches) vom Start bis zur Fertigstellung
+                    aller Prozesse.
+                </li>
+            </ol>
+            <p>
+                Vergleichen Sie die Ergebnisse beider Scheduling-Verfahren. Welche Eigenschaften (s. Vorlesung)
+                priorisieren die Scheduling-Verfahren.
+            </p>
+        </section>
+    </main>
+</body>
+
+</html>
