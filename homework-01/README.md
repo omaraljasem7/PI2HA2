@@ -13,7 +13,52 @@ zügig lösen können sollen. Bereiten Sie sich also gut vor!
 
 ## Aufgabe 1: Dateisysteme &ndash; FAT
 
-Helfen Sie dem Pokémon-Forschungsteam, die Daten eines [antiken FAT-Speichers](./FAT-Tabelle.html) zu rekonstruieren. Der Speicher verwendet 4 Bytes pro Cluster statt der heute üblichen 4 kB. Eine Kopie des Speichers finden Sie in den Dateien FAT-Tabelle.ods und FAT-Tabelle.csv.
+Helfen Sie dem Pokémon-Forschungsteam, die Daten eines antiken FAT-Speichers zu rekonstruieren. Der Speicher verwendet 4 Bytes pro Cluster statt der heute üblichen 4 kB.
+
+### Daten
+
+| Index | FAT       | Cluster [je 4 Byte]   |
+|-------|-----------|-----------------------|
+|  0    | 0x0000    | Bisa                  |
+|  1    | 5         | Wir                   |
+|  2    | 31        | E8gm                  |
+|  3    | 0x0000    | Pika                  |
+|  4    | 8         | http                  |
+|  5    | 14        | <3 E                  |
+|  6    | 0x0000    | Merr                  |
+|  7    | 29        | -Aer                  |
+|  8    | 9         | s://                  |
+|  9    | 10        | www.                  |
+| 10    | 11        | yout                  |
+| 11    | 15        | ube.                  |
+| 12    | 0x0000    | y ch                  |
+| 13    | 0x0000    | rist                  |
+| 14    | EOF       | voli                  |
+| 15    | 16        | com/                  |
+| 16    | 22        | watc                  |
+| 17    | 0x0000    | mas_                  |
+| 18    | 7         | Mega                  |
+| 19    | 0x0000    | rand                  |
+| 20    | EOF       | tyl_                  |
+| 21    | 0x0000    | omst                  |
+| 22    | 2         | h?v=                  |
+| 23    | 0x0000    | uff_                  |
+| 24    | 0x0000    | FooB                  |
+| 25    | EOF       | PlI_                  |
+| 26    | 0x0000    | sam_                  |
+| 27    | 0x0000    | Knof                  |
+| 28    | 0x0000    | ensa                  |
+| 29    | 20        | odac                  |
+| 30    | 0x0000    | Blab                  |
+| 31    | 25        | ARGv                  |
+
+### Stammverzeichnis
+
+| Dateiname     | Datum      | Größe    | Startindex    |
+|---------------|------------|----------|---------------|
+| eevee.txt     | 04.02.2024 | 12 Bytes |  1            |
+| song.txt      | 13.03.2007 | 43 Bytes |  4            |
+| lost.txt      | 01.01.1970 | 15 Bytes | 18            |
 
 1. Rekonstruieren Sie alle drei Dateien aus dem Stammverzeichnis. Geben Sie die Clusterkette und den Text in Ihrer Lösung an.
 2. Speichern Sie anschließend folgende Nachricht im FAT-Speicher: `Relaxo ist mein Spirit-Pokémon`. Überschreiben Sie dabei nur freie Cluster. Das erste Cluster soll an Position 3 stehen. Nutzen Sie jeweils das nächstfolgende freie Cluster für Ihre Clusterkette und ergänzen Sie das Stammverzeichnis entsprechend (`Relaxo.txt`).
@@ -37,7 +82,6 @@ Gegeben sei ein **ext2-Dateisystem** mit folgenden Eigenschaften:
 | 29    | Verzeichnis | 30 Bytes  | 50, 178, 12, 234, 99, 9, 188, 241   |
 
 ### Inode 1: Cluster-Inhalte des Wurzelverzeichnisses
-
 
 | Name          | Inode |
 |---------------|-------|
