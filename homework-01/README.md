@@ -114,7 +114,8 @@ Gegeben sei ein **ext2-Dateisystem** mit folgenden Eigenschaften:
 | 301       | Raik      |
 
 1. Wie lauten die Inhalte der drei Dateien im Wurzelverzeichnis?
-2. Ein neuer Eintrag *shiny.txt* mit Inode 35 soll zum Wurzelverzeichnis hinzugefügt werden. Die Datei soll den Inhalt <code>Shiny-Suche läuft!</code> enthalten. Gehen Sie davon aus, dass alle nicht angegebenen Clusteradresse unbelegt sind und starten Sie bei Clusteradresse 140. Passen Sie dazu alle notwendigen Tabellen an.
+2. Ein neuer Eintrag *shiny.txt* mit Inode 35 soll zum Wurzelverzeichnis hinzugefügt werden. Die Datei soll den Inhalt <code>Shiny-Suche läuft!</code> enthalten. Beginnen Sie die Belegung bei Clusteradresse 240. Gehen Sie davon aus, dass alle in der Tabelle aufgeführten Cluster bereits belegt sind und alle nicht aufgeführten Cluster noch frei sind. Tragen Sie die benötigten Einträge in die Markdown-Tabelle ein und passen Sie alle betroffenen Tabellen entsprechend an.
+
 
 
 ## Aufgabe 3: Prozessverwaltung &ndash; Scheduling
