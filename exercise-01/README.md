@@ -106,6 +106,8 @@ podman run --rm -ti -v ./exercise-01/cheatcodes:/cheatcodes:Z git-registry.thm.d
 
 Der Befehl bindet die Cheatcodes in den startenden Container ein. Da unsere Container beim Starten immer neu aus einem Image erstellt werden, befinden Sie sich erneut am Anfang des Spiels. Führen Sie den Cheat mit `sh /cheatcodes/winner-winner-chicken-dinner.sh` im Container aus. Hat alles geklappt? Prüfen Sie den *Team* und *Indigo-Plateau* Ordner.
 
+*Fehler beim Ausführen?* Unter Windows müssen die Zeilenenden auf `LF` statt `CRLF` eingestellt sein. Die Umstellung erfolgt in der Statusleiste von VS Codium/Code.
+
 
 
 ## Aufgabe 4: THM GitLab
