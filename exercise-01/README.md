@@ -116,7 +116,7 @@ Die THM betreibt einen eigenen [GitLab-Server](https://git.thm.de). Auf diesem k
 
 - Besuchen Sie den [GitLab-Server](https://git.thm.de) im Browser und loggen Sie sich mit Ihrem THM-Account ein.
 - Erstellen Sie ein neues *privates* Projekt (z.B. *PI2-Exercise-01*)
-- Klonen Sie das Repository durch `git clone https://git.thm.de/...` im Terminal. Achten                     Sie darauf die richtige URL für das Repository zu verwenden. Sollten Sie nach einem Nutzernamen und Passwort gefragt werden, geben Sie erneut Ihren THM-Login ein. Sollten Sie nicht nach einem Nutzernamen gefragt werden, schreiben Sie Ihn wie folgt in die URL: `git clone https://USERNAME@git.thm.de/...`
+- Klonen Sie das Repository durch `git clone https://git.thm.de/...` im Terminal. Achten Sie darauf die richtige URL für das Repository zu verwenden. Sollten Sie nach einem Nutzernamen und Passwort gefragt werden, geben Sie erneut Ihren THM-Login ein. Sollten Sie nicht nach einem Nutzernamen gefragt werden, schreiben Sie Ihn wie folgt in die URL: `git clone https://USERNAME@git.thm.de/...`
 - Kopieren Sie die Cheatdatei aus der letzten Aufgabe in das Repository. Fügen Sie die Datei mit `git add` hinzu und committen Sie die Datei.
 - Pushen Sie den Stand Ihrer Versionsdatenbank auf den Server: `git push`.
 - Prüfen Sie im Browser, ob die Datei im GitLab-Repository angekommen ist.
