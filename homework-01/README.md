@@ -77,9 +77,9 @@ Gegeben sei ein **ext2-Dateisystem** mit folgenden Eigenschaften:
 | Inode | Typ         | Größe     | Direkte Clusteradressen             |
 |-------|-------------|-----------|-------------------------------------|
 |  1    | Verzeichnis | 64 Bytes  | 105, 203, 87, 156, ...              |
-|  8    | Verzeichnis | 13 Bytes  | 42, 199, 73, 8                      |
-| 17    | Verzeichnis | 16 Bytes  | 301, 15, 222, 89                    |
-| 29    | Verzeichnis | 30 Bytes  | 50, 178, 12, 234, 99, 9, 188, 241   |
+|  8    | Datei       | 13 Bytes  | 42, 199, 73, 8                      |
+| 17    | Datei       | 16 Bytes  | 301, 15, 222, 89                    |
+| 29    | Datei       | 30 Bytes  | 50, 178, 12, 234, 99, 9, 188, 241   |
 
 ### Inode 1: Cluster-Inhalte des Wurzelverzeichnisses
 
