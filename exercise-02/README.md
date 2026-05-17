@@ -23,10 +23,11 @@ Als erstes kümmern wir uns darum, dass wir zufällige Pokémon angezeigt bekomm
 `POST /dislike`
 : Erhöhen Sie den dislike-Zähler des Pokémon um eins. Zeigen Sie den Text *"Das Pokémon #[Nummer] ist traurig! 😞"* und einen Link zur Startseite an.
 
-**Erweiterung:** Lagern Sie das Auswürfeln des nächsten Pokémon und das Erstellen vom HTML-Code in der Variablen content (`GET /`) in eine eigene Funktion aus. Diese Funktion soll anschließend auch in `POST /like` und `POST /dislike` verwendet werden, damit nach jedem Like/Dislike sofort das nächste Pokémon-Voting angezeigt wird.
+**Optionale Erweiterung:** Rendern Sie statt der Texte für die Routen `POST /like` und `POST /dislike` das Handlebars-Template `voting.hbs`.
+
 
 ### Highscore
-Als nächstes möchten wir die beliebtesten Pokémon ausgeben. Dazu erstellen wir zwei Routen. Eine Route zeigt die Liste als HTML-Webseite an und die andere kann verwendet werden, um die beliebtesten Pokémon im JSON-Format auszulesen (z.B. zum Auslesen aus anderen Anwendungen wie einer Smartphone-App).
+Als nächstes möchten wir die beliebtesten Pokémon ausgeben. Dazu erstellen wir zwei Routen. Eine Route zeigt die Liste als HTML-Webseite an und die andere kann verwendet werden, um die beliebtesten Pokémon im JSON-Format auszulesen (z.B. zum Auslesen aus anderen Anwendungen wie einer Smartphone-App). Erstellen Sie hierfür eigene Templates mit Handlebars (in `templates`).
 
 `GET /highscore`
 : Gibt eine HTML-Webseite mit den beliebtesten Pokémon zurück. Die Beliebtheit errechnet sich aus `like - dislike`. Sortieren Sie die Liste, dass das beliebteste Pokémon oben steht. Pokémon ohne Likes und Dislikes brauchen nicht dargestellt werden. Wenn Sie möchten, können Sie neben dem Bild des Pokémon zusätzlich dessen Beliebtheitswert und Pokémon-ID anzeigen.
