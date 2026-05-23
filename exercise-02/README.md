@@ -15,7 +15,7 @@ Rufen Sie [Poké-Tinder](http://127.0.0.1:8888) in Ihrem Browser auf, um zu übe
 Als erstes kümmern wir uns darum, dass wir zufällige Pokémon angezeigt bekommen und diese mit Like (👍) und Dislike (👎) bewerten können. Implementieren Sie dazu folgende Routen:
 
 `GET /`
-: Aktuell gibt diese Route immer das gleiche Pokémon zurück. Passen Sie die Route an, sodass es ein zufälliges Pokémon der ersten Generation [0, 151] zum Bewerten zurück gibt.
+: Aktuell gibt diese Route immer das gleiche Pokémon zurück. Passen Sie die Route an, sodass es ein zufälliges Pokémon der ersten Generation [1, 151] zum Bewerten zurück gibt.
 
 `POST /like`
 : Erhöhen Sie den like-Zähler des Pokémon um eins. Zeigen Sie den Text *"Das Pokémon #[Nummer] ist glücklich! 😄"* und einen Link zur Startseite an.
