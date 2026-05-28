@@ -33,7 +33,7 @@ Sie können cURL z.B. (siehe PI1) in einer Shell im Container nutzen: `podman ru
 
 ### Filter
 
-Implementieren Sie eine Filterfunktion für die vorhandene Route `GET /api/v1/pokemon`. Nutzen Sie den Query‑Parameter `type`, um Pokémon über die URL nach ihrem Typ zu filtern. Zum Beispiel soll die Anfrage `GET /api/v1/pokemon?type=poison` ein JSON‑Array aller Gift‑Pokémon zurückgeben. Unbekannte Typen geben eine leere Liste zurück (Statuscode 200).
+Implementieren Sie eine Filterfunktion für die vorhandene Route `GET /api/v1/pokemon`. Nutzen Sie den Query‑Parameter `type`, um Pokémon über die URL nach ihrem Typ zu filtern. Zum Beispiel soll die Anfrage `GET /api/v1/pokemon?type=feuer` ein JSON‑Array aller Feuer‑Pokémon zurückgeben. Unbekannte Typen geben eine leere Liste zurück (Statuscode 200).
 
 Sie können den Query-Parameter mithilfe von
 ```
