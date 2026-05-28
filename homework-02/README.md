@@ -5,11 +5,11 @@ Die zweite Hausübung prüft Ihr Verständnis und Ihre praktischen Fähigkeiten,
 
 ## Pokédex Webserver
 
-Implementieren Sie einen einfachen Webserver für einen Pokédex, der Informationen zu Pokémon bereitstellt und verschiedene HTTP‑Routen bedient. Im Ordner `Pokedex` finden Sie ein vorbereitetes Vert.x‑Projekt. Öffnen Sie den Workspace `Pokedex.code-workspace`. Das Projekt enthält bereits Datensätze zu den ersten 251 Pokémon.
+Implementieren Sie einen einfachen Webserver für einen Pokédex, der Informationen zu Pokémon bereitstellt und verschiedene HTTP‑Routen bedient. Im Ordner `Pokedex` finden Sie ein vorbereitetes Vert.x‑Projekt. Öffnen Sie den Workspace `Pokedex.code-workspace`. Das Projekt enthält bereits Datensätze zu den ersten 151 Pokémon.
 
 Ergänzen Sie im Projekt die folgenden HTTP‑Routen (oder vervollständigen Sie vorhandene Handler), sodass der Server korrekt antwortet:
-- `GET /pokedex`: Zeigt eine Webseite mit Bildern und Namen der ersten 251 Pokémon an (als Liste oder Tabelle). Die Bilder der Pokémon sind bereits im Ordner `public` vorhanden, müssen jedoch noch per `StaticHandler` ausgeliefert werden.
-- `GET /pokedex/:id`: Soll eine Webseite mit einer Detailansicht des Pokémon mit der ID `id` zurückgeben. Beispiel: `GET /pokedex/151` soll den Namen, das Bild und den Beschreibungstext von Mew ausgeben. Achten Sie auf eine korrekte Fehlerbehandlung, wenn keine gültige Pokémon‑ID im Bereich [1, 251] ausgewählt wurde
+- `GET /pokedex`: Zeigt eine Webseite mit Bildern und Namen der ersten 151 Pokémon an (als Liste oder Tabelle). Die Bilder der Pokémon sind bereits im Ordner `public` vorhanden, müssen jedoch noch per `StaticHandler` ausgeliefert werden.
+- `GET /pokedex/:id`: Soll eine Webseite mit einer Detailansicht des Pokémon mit der ID `id` zurückgeben. Beispiel: `GET /pokedex/151` soll den Namen, das Bild und den Beschreibungstext von Mew ausgeben. Achten Sie auf eine korrekte Fehlerbehandlung, wenn keine gültige Pokémon‑ID im Bereich [1, 151] ausgewählt wurde
 
 *Hinweis:* Sie dürfen die Webseiten gerne mit CSS optisch ansprechend gestalten. Der Fokus liegt jedoch auf dem Backend.
 
