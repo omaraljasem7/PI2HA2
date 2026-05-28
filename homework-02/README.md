@@ -37,7 +37,7 @@ Implementieren Sie eine Filterfunktion für die vorhandene Route `GET /api/v1/po
 
 Sie können den Query-Parameter mithilfe von
 ```
-String typeQuery = context.queryParam("type");
+String typeQuery = ctx.queryParam("type");
 ```
 aus der URL auslesen. Machen Sie die Filterung am Besten fall‑insensitiv (z.B. durch `.toLowerCase()`).
 
