@@ -53,6 +53,7 @@ public class Pokemon {
     json.put("name", this.name);
     json.put("type", this.type);
     json.put("description", this.description);
+    json.put("imageUrl",String.format("/static/images/pokemon/%03d.png",this.id));
     return json;
   }
 

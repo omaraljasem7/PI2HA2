@@ -2,6 +2,18 @@
 
 <h1>Pokédex Webserver</h1>
 
-Hier Pokémon auflisten (Liste/Tabelle)
+<!--Hier Pokémon auflisten (Liste/Tabelle) -->
+<div class="pokemon-list">
+
+  {{#each gen1}}
+
+    <div class ="pokemon-card">
+      <img src="{{imageUrl}}" alt="{{name}}">
+      <p>{{id}} - {{name}}</p>
+    </div>
+
+  {{/each}}
+
+</div>
 
 {{> footer}}
